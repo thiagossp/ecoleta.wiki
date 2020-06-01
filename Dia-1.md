@@ -1,4 +1,5 @@
 # Comandos executados na primeira aula:
+## Back-end
   - [npm install express](#express)
   - [npm install typescript -D](#typescript)
   - [npm install @types/express -D](#type/express)
@@ -9,6 +10,10 @@
   - npm install ts-node-dev -D
   - npx ts-node-dev .\src\server.ts
   - npm run dev
+
+## Front-end (Web)
+  - npx create-react-app web --template=typescript
+  - npm start app
 
 # Express
 Framawork para aplicativos web. É necessário para trabalhar com as rotas).  
