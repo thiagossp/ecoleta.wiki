@@ -1,1 +1,1 @@
-Welcome to the ecoleta wiki!
+- [Server](https://github.com/thiagossp/ecoleta/wiki/Server)
