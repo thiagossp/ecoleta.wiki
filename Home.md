@@ -1,1 +1,1 @@
-- [Server](https://github.com/thiagossp/ecoleta/wiki/Server)
+- [Dia 1](https://github.com/thiagossp/ecoleta/wiki/Server)
