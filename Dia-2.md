@@ -52,3 +52,9 @@ Utilizado para popular as tabelas
 2. Adicionar a chave de seeds (`seeds: { directory: path.resolve(__dirname, 'src', 'database', 'seeds')`) no arquivo `knexfile.ts`
 3. Adicionar o comando do knex (´"knex:seed": "knex --knexfile knexfile.ts seed:run"´) aos scripts do `package.json` e executar no terminal `npm run knex:seed`
 
+# Funcionalidades
+1. Listar os itens de coleta;
+2. Cadastrar pontos de coleta;
+3. Listar os pontos de coleta (com filtro por estado, cidade e itens);
+4. Listar um ponto de coleta específico (detalhamento);
+
