@@ -16,8 +16,9 @@
 - Request Body: Parâmetos para criação/atualização de informações
 
 # Pacotes utilizados:
-- [KNEX.js](http://knexjs.org/) => Query builder
-- [Sqlite3](https://www.npmjs.com/package/sqlite3) => Banco de dados
+- [KNEX.js](http://knexjs.org/)
+- [Sqlite3](https://www.npmjs.com/package/sqlite3)
+- [CORS](https://www.npmjs.com/package/cors)
 
 # Banco de Dados:
 No projeto será utilizado o banco relacional SQLite e o KNEX.js para realizar a conexão e as operações com o banco.
@@ -37,18 +38,18 @@ No projeto será utilizado o banco relacional SQLite e o KNEX.js para realizar a
 - point_items (Relacionamento N-N entre os pontos de coletas e o itens coletados)
   - point_id
   - item_id
-## Migation:
+## Migration:
 Utilizado para criar o banco e as tabelas
 1. Instalar o KNEX.js
 2. Instalar o Sqlite3
-3. Criar o arquivos de conexão do KNEX (src/database/connection.ts)
-4. Criar os arquivos de migration (src/database/migrations/*)  
+3. Criar o arquivo de conexão do KNEX ([connection.ts](https://github.com/thiagossp/ecoleta/blob/master/server/src/database/connection.ts))
+4. Criar os arquivos de migration ([migrations](https://github.com/thiagossp/ecoleta/tree/master/server/src/database/migrations))  
 **OBS**: A migração é feita na ordem dos arquivos, portanto é necessário nomear de forma a deixa-los na ordem correta
-5. Criar o arquivo de configuração do KNEX (./knexfile.ts)
+5. Criar o arquivo de configuração do KNEX ([knexfile.ts](https://github.com/thiagossp/ecoleta/blob/master/server/knexfile.ts))
 6. Adicionar o comando do knex (`"knex --knexfile knexfile.ts migrate:latest"`) aos scripts do `package.json` e executar no terminal `npm run knex:seed`
 ## Seeds:
 Utilizado para popular as tabelas
-1. Criar o arquivo de seed (exemplo: src/database/seeds/create_items.ts)
+1. Criar os arquivos de seed ([seeds](https://github.com/thiagossp/ecoleta/tree/master/server/src/database/seeds))
 2. Adicionar a chave de seeds (`seeds: { directory: path.resolve(__dirname, 'src', 'database', 'seeds')`) no arquivo `knexfile.ts`
 3. Adicionar o comando do knex (´"knex:seed": "knex --knexfile knexfile.ts seed:run"´) aos scripts do `package.json` e executar no terminal `npm run knex:seed`
 
