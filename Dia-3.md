@@ -1,5 +1,7 @@
 ## 1. Pacotes utilizados
 * react-icons;
+* react-router-dom
+* @types/react-router-dom
 
 ## 2. Limpeza do projeto web
 
