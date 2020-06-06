@@ -1,6 +1,9 @@
-# 1. Limpeza do projeto web
+## 1. Pacotes utilizados
+* react-icons;
 
-1. Apagar todos os arquivos que foram criados automaticamente pelo React e que não serão utilizados pelo projeto:
+## 2. Limpeza do projeto web
+
+### 1. Apagar todos os arquivos que foram criados automaticamente pelo React e que não serão utilizados pelo projeto:
 * /
 > 1. README.md
 * /public
@@ -16,9 +19,9 @@
 > 4. serviceWorker.ts
 > 5. setupTest.ts
 
-2. Limpar os arquivos restantes apagando as dependências dos arquivos que foram deletados (ver commit "Dia 3 - Limpeza dos arquivos iniciais")
+### 2. Limpar os arquivos restantes apagando as dependências dos arquivos que foram deletados (ver commit "Dia 3 - Limpeza dos arquivos iniciais")
 
-# 2. Conceitos
+## 3. Conceitos
 * **index.html e div#root**  
 
 * **JSX e TSX:**  
@@ -34,12 +37,11 @@ A explicação mais correta e completa está na própria documentação do [Reac
 
 * **Estado e imutabilidade**  
 
-
-# 3. Contrução do HTML da primeira página
-# 4. Configuração da navegação
-# 5. Contrução do HTML do formulário
-# 6. Integrando mapa no formulário
-# 7. Buscando itens de coleta da API
-# 8. Buscando estados e cidades do IBGE
-# 9. Cadastro de pontos de coleta na API
-# 10. Mensagem de sucesso
+## 4. Contrução do HTML da primeira página
+## 5. Configuração da navegação
+## 6. Contrução do HTML do formulário
+## 7. Integrando mapa no formulário
+## 8. Buscando itens de coleta da API
+## 9. Buscando estados e cidades do IBGE
+## 10. Cadastro de pontos de coleta na API
+## 11. Mensagem de sucesso
