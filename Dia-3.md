@@ -2,6 +2,8 @@
 * react-icons;
 * react-router-dom
 * @types/react-router-dom
+* leaflet
+* react-leaflet
 
 ## 2. Limpeza do projeto web
 
