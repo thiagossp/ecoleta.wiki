@@ -1,9 +1,10 @@
 ## 1. Pacotes utilizados
 * react-icons;
 * react-router-dom
-* @types/react-router-dom
+* @types/react-router-dom -D
 * leaflet
 * react-leaflet
+* @types/react-leaflet -D
 
 ## 2. Limpeza do projeto web
 
