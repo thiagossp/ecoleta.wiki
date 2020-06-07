@@ -50,5 +50,7 @@ A explicação mais correta e completa está na própria documentação do [Reac
 ## 8. Buscando itens de coleta da API  
 ## 9. Buscando estados e cidades do IBGE  
 API do [IBGE](https://servicodados.ibge.gov.br/api/docs/localidades?versao=1)
-## 10. Cadastro de pontos de coleta na API
-## 11. Mensagem de sucesso
+## 10. Opções para o usuário selecionar uma localidade no mapa
+## 11. Carregar a localização atual do usuário no mapa
+## 12. Cadastro de pontos de coleta na API
+## 13. Mensagem de sucesso
