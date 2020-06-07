@@ -5,6 +5,7 @@
 * leaflet
 * react-leaflet
 * @types/react-leaflet -D
+* axios
 
 ## 2. Limpeza do projeto web
 
@@ -46,7 +47,8 @@ A explicação mais correta e completa está na própria documentação do [Reac
 ## 5. Configuração da navegação
 ## 6. Contrução do HTML do formulário
 ## 7. Integrando mapa no formulário
-## 8. Buscando itens de coleta da API
-## 9. Buscando estados e cidades do IBGE
+## 8. Buscando itens de coleta da API  
+## 9. Buscando estados e cidades do IBGE  
+API do [IBGE](https://servicodados.ibge.gov.br/api/docs/localidades?versao=1)
 ## 10. Cadastro de pontos de coleta na API
 ## 11. Mensagem de sucesso
